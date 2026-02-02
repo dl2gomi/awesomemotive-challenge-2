@@ -1,0 +1,32 @@
+{
+  "name": "jinkang-awesomemotive-challenge-2",
+  "version": "1.0.0",
+  "description": "WPForms Landing Page - Developer Challenge",
+  "main": "index.html",
+  "scripts": {
+    "sass": "sass src/scss/style.scss dist/css/style.css --style=compressed --watch",
+    "sass:build": "sass src/scss/style.scss dist/css/style.css --style=compressed",
+    "gulp": "gulp",
+    "watch": "gulp watch",
+    "build": "gulp build",
+    "dev": "gulp"
+  },
+  "keywords": [
+    "wpforms",
+    "landing-page",
+    "sass",
+    "gulp"
+  ],
+  "author": "Jin Kang",
+  "license": "MIT",
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-sass": "^5.1.0",
+    "sass": "^1.69.5",
+    "gulp-autoprefixer": "^8.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-rename": "^2.0.0",
+    "gulp-sourcemaps": "^3.0.0"
+  }
+}
+
